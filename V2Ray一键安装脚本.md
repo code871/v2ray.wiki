@@ -218,8 +218,8 @@ Telegram 群组：<a href="https://t.me/blog233" rel="nofollow" target="_blank">
      https://t.me/blog233 
 </a>
 <br />
-Github 反馈：<a href="https://github.com/233boy/v2ray/issues" rel="nofollow" target="_blank">
-     https://github.com/233boy/v2ray/issues 
+Github 反馈：<a href="https://github.com/code871/v2ray/issues" rel="nofollow" target="_blank">
+     https://github.com/code871/v2ray/issues 
 </a>
 <br />
 任何有关于 V2Ray 的问题，请自行到 V2Ray 官方反馈。<br />
@@ -233,7 +233,7 @@ Github 反馈：<a href="https://github.com/233boy/v2ray/issues" rel="nofollow" 
      https://github.com/code871/v2ray/fork 
 </a>
 <br />
-安装方法，确保你已经 Fork 了脚本，将 233boy 修改成你的 Github 用户名</p>
+安装方法，确保你已经 Fork 了脚本，将 code871 修改成你的 Github 用户名</p>
 
 <pre><code>git clone https://github.com/code871/v2ray -b master
 cd v2ray
