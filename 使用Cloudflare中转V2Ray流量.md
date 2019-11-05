@@ -17,7 +17,7 @@
 
 <h2 id="这是一个提示">这是一个提示</h2>
 
-<p>真是无聊，折腾啥啊。<a href="https://affping.com/to/bwgjms/post/how-to-buy-justmysocks/" class="links" target="_blank">买个搬瓦工 Just My Socks 先凑合用着就可以了</a>，<b>被墙自动换 IP，无须担心 IP 被墙！</b>Just My Socks 是搬瓦工出品的代理服务，质量可靠，优质 CN2 GIA 线路，并且支持退款，放心无忧。<br />
+<p>真是无聊，折腾啥啊。<a href="https://justmysocks.xyz/buy/" class="links" target="_blank">买个搬瓦工 Just My Socks 先凑合用着就可以了</a>，<b>被墙自动换 IP，无须担心 IP 被墙！</b>Just My Socks 是搬瓦工出品的代理服务，质量可靠，优质 CN2 GIA 线路，并且支持退款，放心无忧。<br />
 套什么 CF，速度慢到怀疑人生。</p>
 
 <h2 id="准备">准备</h2>
@@ -81,7 +81,7 @@ centos 系统安装 Curl 方法: <code>yum update -y &amp;&amp; yum install curl
 <blockquote>
 <p>V2Ray 客户端使用教程：<br />
 Windows<br />
-<a href="https://github.com/code871/v2ray/wiki/V2RayN%E4%BD%BF%E7%94%A8%E6%95%99%E7%A8%8B" rel="nofollow" target="_blank">V2RayN使用教程</a></p>
+<a href="https://github.com/233boy/v2ray/wiki/V2RayN%E4%BD%BF%E7%94%A8%E6%95%99%E7%A8%8B" rel="nofollow" target="_blank">V2RayN使用教程</a></p>
 </blockquote>
 
 <div class="post-ad">

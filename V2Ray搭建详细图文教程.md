@@ -4,13 +4,13 @@
 <h2 id="前言">前言</h2>
 
 <p>此 V2Ray 教程完完全全是为小白准备的，从购买 VPS 到使用 SSH 登录并使用 V2Ray 一键安装脚本配置 V2Ray，详细的图文教程确保你可以百分百成功搭建 V2Ray 使用，哪怕你只是一个小白。<br />
-由于 V2Ray 的配置对于小白来说是非常不友好的，所以此 V2Ray 教程的 V2Ray 服务器端配置将会使用我本人撰写的 <a href="https://github.com/code871/v2ray/wiki/V2Ray%E4%B8%80%E9%94%AE%E5%AE%89%E8%A3%85%E8%84%9A%E6%9C%AC" rel="nofollow" target="_blank">V2Ray 一键安装脚本</a>，这是一个对小白友好的 V2Ray 一键脚本，简化 V2Ray 安装和部署，并且自动开启 BBR 优化，当然你也可以手动打开 BBR 来优化 V2Ray，也可以选择使用锐速来 优化 V2Ray。</p>
+由于 V2Ray 的配置对于小白来说是非常不友好的，所以此 V2Ray 教程的 V2Ray 服务器端配置将会使用我本人撰写的 <a href="https://github.com/233boy/v2ray/wiki/V2Ray%E4%B8%80%E9%94%AE%E5%AE%89%E8%A3%85%E8%84%9A%E6%9C%AC" rel="nofollow" target="_blank">V2Ray 一键安装脚本</a>，这是一个对小白友好的 V2Ray 一键脚本，简化 V2Ray 安装和部署，并且自动开启 BBR 优化，当然你也可以手动打开 BBR 来优化 V2Ray，也可以选择使用锐速来 优化 V2Ray。</p>
 
 <h2 id="v2ray-简介">V2Ray 简介</h2>
 
 <p>官网：<a href="https://www.v2ray.com" rel="nofollow" target="_blank">https://www.v2ray.com</a></p>
 
-<p><a href="https://www.v2ray.com/" rel="nofollow" target="_blank">V2Ray(Project V)</a> 相对于 Shadowsocks，V2Ray 更像全能选手，拥有更多可选择的协议 / 传输载体 (Socks、HTTP、TLS、TCP、mKCP、WebSocket )，还有强大的路由功能，不仅仅于此，它亦包含 Shadowsocks 组件，你只需要安装 V2Ray，你就可以使用所有的 V2Ray 相关的特性包括使用 Shadowsocks，由于 V2Ray 是使用 GO 语言所撰写的，天生的平台部署优势，下载即可使用，当然啦，由于 V2Ray 的配置相对来说是很繁琐的，毫无夸张的说，但是有了本人所写的 <a href="https://github.com/code871/v2ray/wiki/V2Ray%E4%B8%80%E9%94%AE%E5%AE%89%E8%A3%85%E8%84%9A%E6%9C%AC" rel="nofollow" target="_blank">V2Ray 一键安装脚本</a> 加持下，使用 V2Ray 便会显得轻松多了。</p>
+<p><a href="https://www.v2ray.com/" rel="nofollow" target="_blank">V2Ray(Project V)</a> 相对于 Shadowsocks，V2Ray 更像全能选手，拥有更多可选择的协议 / 传输载体 (Socks、HTTP、TLS、TCP、mKCP、WebSocket )，还有强大的路由功能，不仅仅于此，它亦包含 Shadowsocks 组件，你只需要安装 V2Ray，你就可以使用所有的 V2Ray 相关的特性包括使用 Shadowsocks，由于 V2Ray 是使用 GO 语言所撰写的，天生的平台部署优势，下载即可使用，当然啦，由于 V2Ray 的配置相对来说是很繁琐的，毫无夸张的说，但是有了本人所写的 <a href="https://github.com/233boy/v2ray/wiki/V2Ray%E4%B8%80%E9%94%AE%E5%AE%89%E8%A3%85%E8%84%9A%E6%9C%AC" rel="nofollow" target="_blank">V2Ray 一键安装脚本</a> 加持下，使用 V2Ray 便会显得轻松多了。</p>
 
 <h2 id="备注">备注</h2>
 
@@ -534,11 +534,11 @@ Xshell 是一个 SSH 客户端，要登录 VPS，当然需要 SSH 客户端<br /
 
 <p>线路是比较重要的，像香港和 CN2 GIA 线路到晚上一般不会怎么炸，其他的到了晚上可能会出现很慢慢的感觉。</p>
 
-<p>我本人比较推荐 CN2 GIA 线路，稳定性，速度与价格适中选择，当然啦！如果你觉得价格太贵了，推荐你查看一下<a href="https://affping.com/to/bwgjms/post/how-to-buy-justmysocks/" target="_blank">
+<p>我本人比较推荐 CN2 GIA 线路，稳定性，速度与价格适中选择，当然啦！如果你觉得价格太贵了，推荐你查看一下<a href="https://justmysocks.xyz/buy/" target="_blank">
      Just My Socks  
 </a>
 ，搬瓦工官方出品的代理服务，同样是 CN2 GIA 线路，<strong>每月仅需 $2.88 起！</strong>并且支持退款，放心无忧，再也不用自己折腾搭建了，<strong>最最最最重要的是：被墙自动换 IP，无须担心 IP 被墙！</strong><br />
-Just My Socks 购买教程在这里：<a href="https://affping.com/to/bwgjms/post/how-to-buy-justmysocks/" target="_blank">
+Just My Socks 购买教程在这里：<a href="https://justmysocks.xyz/buy/" target="_blank">
      Just My Socks 详细图文购买教程  
 </a>
 </p>
@@ -779,7 +779,7 @@ OK，按回车继续</p>
 
 <blockquote>
 <p>Windows<br />
-<a href="https://github.com/code871/v2ray/wiki/V2RayN%E4%BD%BF%E7%94%A8%E6%95%99%E7%A8%8B" rel="nofollow" target="_blank">V2RayN使用教程</a></p>
+<a href="https://github.com/233boy/v2ray/wiki/V2RayN%E4%BD%BF%E7%94%A8%E6%95%99%E7%A8%8B" rel="nofollow" target="_blank">V2RayN使用教程</a></p>
 </blockquote>
 
 <h2 id="v2ray-管理面板">V2Ray 管理面板</h2>
@@ -892,7 +892,7 @@ ISP 常作怪，用 动态端口<br />
 
 <h2 id="v2ray-脚本说明">V2Ray 脚本说明</h2>
 
-<p><a href="https://github.com/code871/v2ray/wiki/V2Ray%E4%B8%80%E9%94%AE%E5%AE%89%E8%A3%85%E8%84%9A%E6%9C%AC" rel="nofollow" target="_blank">V2Ray 一键安装脚本</a></p>
+<p><a href="https://github.com/233boy/v2ray/wiki/V2Ray%E4%B8%80%E9%94%AE%E5%AE%89%E8%A3%85%E8%84%9A%E6%9C%AC" rel="nofollow" target="_blank">V2Ray 一键安装脚本</a></p>
 
 <h2 id="反馈问题">反馈问题</h2>
 
@@ -901,8 +901,8 @@ Telegram 群组：<a href="https://t.me/blog233" rel="nofollow" target="_blank">
      https://t.me/blog233 
 </a>
 <br />
-Github 反馈：<a href="https://github.com/code871/v2ray/issues" rel="nofollow" target="_blank">
-     https://github.com/code871/v2ray/issues 
+Github 反馈：<a href="https://github.com/233boy/v2ray/issues" rel="nofollow" target="_blank">
+     https://github.com/233boy/v2ray/issues 
 </a>
 <br />
 任何有关于 V2Ray 的问题，请自行到 V2Ray 官方反馈。<br />

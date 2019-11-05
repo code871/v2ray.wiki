@@ -10,7 +10,7 @@
 所以，此脚本是为了方便像我这种小小白萌新更加容易去使用 V2Ray，配置 V2Ray。希望对你有帮助 ^_^</p>
 
 <blockquote>
-<p>如果你是毫无经验的小白，搭建 V2Ray 请看此教程：<a href="https://github.com/code871/v2ray/wiki/V2Ray%E6%90%AD%E5%BB%BA%E8%AF%A6%E7%BB%86%E5%9B%BE%E6%96%87%E6%95%99%E7%A8%8B" rel="nofollow" target="_blank">V2Ray搭建详细图文教程</a></p>
+<p>如果你是毫无经验的小白，搭建 V2Ray 请看此教程：<a href="https://github.com/233boy/v2ray/wiki/V2Ray%E6%90%AD%E5%BB%BA%E8%AF%A6%E7%BB%86%E5%9B%BE%E6%96%87%E6%95%99%E7%A8%8B" rel="nofollow" target="_blank">V2Ray搭建详细图文教程</a></p>
 </blockquote>
 
 <h2 id="更新日志">更新日志</h2>
@@ -29,12 +29,12 @@ v3 版本，更加好用了。新年快乐！<br />
 
 <h2 id="这是一个提示">这是一个提示</h2>
 
-<p>真是无聊，折腾啥啊。如果你担心 IP 被墙，建议买个 <a href="https://affping.com/to/bwgjms/post/how-to-buy-justmysocks/" class="links" target="_blank">搬瓦工 Just My Socks </a>先凑合用着就可以了，<b>被墙自动换 IP，无须担心 IP 被墙！</b>Just My Socks 是搬瓦工出品的代理服务，质量可靠，优质 CN2 GIA 线路，并且支持退款，放心无忧。</p>
+<p>真是无聊，折腾啥啊。如果你担心 IP 被墙，建议买个 <a href="https://justmysocks.xyz/buy/" class="links" target="_blank">搬瓦工 Just My Socks </a>先凑合用着就可以了，<b>被墙自动换 IP，无须担心 IP 被墙！</b>Just My Socks 是搬瓦工出品的代理服务，质量可靠，优质 CN2 GIA 线路，并且支持退款，放心无忧。</p>
 
 <h2 id="温馨提示">温馨提示</h2>
 
 <p><strong>特么这个脚本没有挖矿，没有挖矿，没有挖矿。</strong> 我很抱歉……认真的开了个玩笑<br />
-脚本是开源的，开源地址： <a href="https://github.com/code871/v2ray" rel="nofollow" target="_blank">https://github.com/code871/v2ray</a></p>
+脚本是开源的，开源地址： <a href="https://github.com/233boy/v2ray" rel="nofollow" target="_blank">https://github.com/233boy/v2ray</a></p>
 
 <h2 id="功能特点">功能特点</h2>
 
@@ -218,8 +218,8 @@ Telegram 群组：<a href="https://t.me/blog233" rel="nofollow" target="_blank">
      https://t.me/blog233 
 </a>
 <br />
-Github 反馈：<a href="https://github.com/code871/v2ray/issues" rel="nofollow" target="_blank">
-     https://github.com/code871/v2ray/issues 
+Github 反馈：<a href="https://github.com/233boy/v2ray/issues" rel="nofollow" target="_blank">
+     https://github.com/233boy/v2ray/issues 
 </a>
 <br />
 任何有关于 V2Ray 的问题，请自行到 V2Ray 官方反馈。<br />
@@ -229,13 +229,13 @@ Github 反馈：<a href="https://github.com/code871/v2ray/issues" rel="nofollow"
 <h2 id="备份">备份</h2>
 
 <p>为了避免由于不可抗拒的原因所造成本人主动删除脚本，所以建议请将本脚本 Fork 一份<br />
-备份地址：<a href="https://github.com/code871/v2ray/fork" rel="nofollow" target="_blank">
-     https://github.com/code871/v2ray/fork 
+备份地址：<a href="https://github.com/233boy/v2ray/fork" rel="nofollow" target="_blank">
+     https://github.com/233boy/v2ray/fork 
 </a>
 <br />
-安装方法，确保你已经 Fork 了脚本，将 code871 修改成你的 Github 用户名</p>
+安装方法，确保你已经 Fork 了脚本，将 233boy 修改成你的 Github 用户名</p>
 
-<pre><code>git clone https://github.com/code871/v2ray -b master
+<pre><code>git clone https://github.com/233boy/v2ray -b master
 cd v2ray
 chmod +x install.sh
 ./install.sh local
